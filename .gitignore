@@ -1,0 +1,30 @@
+#Project memory
+
+project-memory/
+
+#Environment varibales
+
+.env
+.env.*
+
+#Python Virtual environment
+
+.venv/
+venv/
+
+#Python Caches
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+#Local DB
+
+*.db
+*.sqlite
+*.sqlite3
+
+#OS/editor clutter
+
+.DS_Store
+Thumbs.db
